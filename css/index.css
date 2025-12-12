@@ -1,0 +1,512 @@
+ .search-box  input{
+    width: 650px;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    height: 70px;
+    margin-top: 30px;
+}
+
+.search-box i {
+    padding: 12px 15px;
+    border: none;
+    background: white;
+    cursor: pointer;
+    border-radius: 8px;
+    position: relative;
+    right: 70px;
+    font-size: 20px;
+}
+@media(max-width:600px){
+    .search-box input{
+      width: 400px;
+    }
+}
+.icons {
+    display: flex;
+    /* align-items: center; */
+    gap: 15px;
+    font-size: 40px;
+}
+.searchbar{
+    display: flex;
+    justify-content: space-between;
+}
+@media(max-width:600px){
+    .searchbar{
+        flex-direction: column;
+        justify-content: center;
+    }
+}
+@media(max-width:600px){
+    .icons{
+        flex-direction: column;
+        align-items: center;
+        margin-right: 300px;
+        margin-top: 250px;
+        position: relative;
+        right: 230px;
+        top: 40px;
+    }
+}
+.search{
+    display: flex;
+}
+.navbar1{
+    background-color:  #D693EF;
+    padding: 30px;
+}
+.com{
+    display: flex;
+    padding: 20px;
+}
+@media(max-width:600px){
+    .com{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+.lists ul{
+    display: flex;
+    list-style-type: none;
+    gap: 100px;
+    margin-left: 300px;
+}
+@media(max-width:600px){
+    .lists ul{
+        flex-direction: column;
+        align-items: center;
+        margin: 30px;
+    }
+}
+.nav1 img{
+    margin-left: 45px;
+}
+.register-btn {
+    background: #1fbf3f;
+   
+     border: none;
+     color: white;
+    border-radius: 8px;
+    cursor: pointer;
+   
+    width: 200px;
+    height: 60px;
+}
+.lists ul a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+#navMenu{
+    margin-right: 200px;
+}
+#navMenu ul{
+ display: flex;
+ gap: 40px;
+}
+.nav1 h4{
+   padding-top: 10px;
+   margin-left: 20px;
+}
+.navbar-toggler{
+    margin-right: 200px;
+}
+.head{
+    margin: 30px;
+    text-align: center;
+}
+.section1{
+    display: flex;
+    justify-content: space-evenly;
+    text-align: center;
+}
+@media(max-width:600px){
+    .section1{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.para{
+    margin: 60px;
+}
+.watch1{
+    display: flex;
+    justify-content: center;
+}
+ .para1{
+  width: 60%;
+    background: #f57c00;       /* Orange color */
+    padding: 40px 50px;
+    color: white;
+    height: 200px;
+    position: relative;
+    top: 50px;
+    right: 120px;
+    clip-path: polygon(
+        10% 0%, 100% 0%,
+        100% 100%, 10% 100%,
+        0% 50%
+    )
+    
+ }
+.footer{
+  display: flex;
+  justify-content: space-evenly;
+  padding: 30px;
+  margin-top: 20px;
+}
+@media(max-width:600px){
+  .footer{
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+.footer1{
+  background-color: greenyellow;
+}
+.footer3 ul li{
+  list-style-type: none;
+  margin: 10px;
+}
+.icons i{
+  
+  font-size: 30px;
+  
+}
+.icons{
+  margin-left: 50px;
+  margin-top: 50px;
+}
+.footer1{
+  padding-bottom: 20px;
+}
+.mob{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+.mob1{
+    display: flex;
+   justify-content: space-between;
+   margin: 6px;
+}
+.buy{
+    background-color: green;
+     border: none;
+}
+.buy a{
+    text-decoration: none;
+    color: white;
+   
+}
+.section2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 40px;
+}
+.cat h4{
+    font-size: 50px;
+    margin-left: 50px;
+}
+@media(max-width:600px){
+  .section2{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+.section3{
+    display: flex;
+    justify-content: center;
+    gap: 200px;
+    margin-top: 50px;
+}
+@media(max-width:600px){
+  .section3{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+.stars{
+    display: flex;
+    gap: 2px;
+}
+.box4{
+    width: 200px;
+    background-color: rgb(201, 198, 198);
+    border-radius: 9px;
+}
+.section4{
+    text-align: center;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+}
+@media(max-width:600px){
+  .section4{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+.cartbut{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px;
+}
+.col1{
+    border-radius: 50%;
+    height: 15px;
+    width: 15px;
+    background-color: black;
+}
+.col2{
+    border-radius: 50%;
+    height: 15px;
+    width: 15px;
+    background-color: skyblue;
+}
+.col3{
+    border-radius: 50%;
+    height: 15px;
+    width: 15px;
+    background-color: gray;
+}
+.col{
+    display: flex;
+}
+.box4 img{
+    margin-top: 10px;
+}
+.box4{
+    height: 230px;
+}
+.cart{
+    background-color: yellow;
+    height: 30px;
+    border: none;
+}
+.cart a{
+    text-decoration: none;
+    color: black;
+
+}
+.about{
+    display: flex;
+    width: 80%;
+    background-color: #D693EF;
+    margin: auto;
+    margin-top: 30px;
+    gap: 30px;
+    padding: 30px;
+}
+.about p{
+    width: 50%;
+}
+@media(max-width:600px){
+  .about{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+.about1{
+    display: flex;
+    width: 80%;
+    background-color: lightseagreen;
+    margin: auto;
+    margin-top: 30px;
+    gap: 30px;
+    padding: 30px;
+}
+.about1 p{
+    width: 70%;
+    color: white;
+}
+@media(max-width:600px){
+  .about1{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+.about1 img{
+    border-radius: 50%;
+}
+.detail span{
+    display: flex;
+}
+.section5{
+    display: flex;
+    gap: 20px;
+    width: 40%;
+    margin: auto;
+    padding: 10px;
+     border-radius: 10px;
+     margin-top: 30px;
+}
+@media(max-width:600px){
+  .section5{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+.section6{
+    display: flex;
+   justify-content: center;
+ margin-top: 20px;
+}
+.buy1{
+    display: flex;
+    justify-content: space-between;
+    /* margin: 10px; */
+}
+.oppo{
+    border: 1px solid;
+   padding: 10px;
+}
+.offer{
+    border-radius: 50%;
+    height: 150px;
+    width: 150px;
+    background-color: #f57c00;
+    text-align: center;
+    padding: 50px;
+   margin-top: 250px;
+}
+.buynow{
+    background-color: green;
+    border: none;
+    width: 100px;
+    border-radius: 4px;
+}
+.buynow a{
+    color: black;
+    text-decoration: none;
+}
+.rup{
+    display: flex;
+    gap: 3px;
+}
+.mobile{
+    display: flex;
+    justify-content: space-between;
+   
+}
+.price{
+    width: 60%;
+    margin: auto;
+     margin-top: 20px;
+}
+.proceed{
+    width: 250px;
+    background-color: green;
+    height: 50px;
+  margin-left: 300px;
+  border: none;
+  border-radius: 4px;
+}
+.proceed a{
+    color: white;
+    text-decoration: none;
+}
+@media(max-width:600px){
+  .section6{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+  .proceed{
+    margin: 20px;
+  }
+}
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 30%;
+    margin: auto;
+    margin-top: 20px;
+}
+.form input{
+    height: 50px;
+    background-color: rgb(183, 176, 176);
+    color: black;
+    border: none;
+}
+.form textarea{
+    height: 100px;
+    background-color: rgb(183, 176, 176);
+    color: black;
+    border: none;
+}
+.payoption{
+    display: flex;
+  justify-content: center;
+   gap: 100px;
+}
+@media(max-width:600px){
+  .payoption{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+.scooter{
+    display: flex;
+    flex-direction: column;
+}
+.section7{
+    display: flex;
+    justify-content: center;
+}
+@media(max-width:600px){
+  .section8{
+    flex-direction: column;
+    align-items: center;
+    
+  }
+}
+.sco{
+    display: flex;
+   
+}
+.aro{
+    position: relative;
+    bottom: 130px;
+}
+.vec{
+    position: relative;
+    left: 80px;
+    bottom: 40px;
+}
+.arrow {
+  width: 0;
+  height: 0;
+  border-style: solid;
+  /* Adjust border-width to control the size of the arrow */
+  border-width: 10px; 
+}
+.right {
+  /* Only the left border is colored, forming a rightward triangle */
+  border-color: transparent transparent transparent black;
+  border-left-color: black;
+}
+.line{
+   border:1px solid;
+   width: 120px;
+   height: 1px;
+   position: relative;
+   top: 10px;
+}
+.section8{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    text-align: center;
+}
